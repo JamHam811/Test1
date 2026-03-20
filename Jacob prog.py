@@ -1,2 +1,2 @@
-function Jacob
+print("Hello, world!")
 
